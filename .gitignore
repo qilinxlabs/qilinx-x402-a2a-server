@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.env
+*.log
+.kiro/.gitkeep
+.kiro/resources/a2alib.md
